@@ -1,0 +1,44 @@
+# Agent rules
+
+For any AI agent working in this repo (Claude Code, Codex, Cursor, Copilot...).
+These rules win over any skill, plugin or default habit.
+Full rules are in the repo root: `ISSUE_TRACKING.md`, `COMMIT.md`, `TESTING.md`, `DESIGN.md`, `DOCUMENTATION.md`.
+
+## Before you start
+- Work only on an open GitHub issue. No issue, no code: draft one in `.temp/` and ask.
+- Read the issue's Acceptance criteria and Tests checklists. That is the scope; nothing more.
+- Write the smallest change that meets them.
+
+## Branches and commits
+- Never push to `main`. One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
+- Conventional Commits: `type(scope): summary`, with `Refs #N` in the body.
+- Atomic commits: it builds and the tests pass at each one.
+- `fix:` = patch, `feat:` = minor, `feat!:` / `BREAKING CHANGE:` = major. Pick the type honestly; it sets the version.
+- Never edit the version or `CHANGELOG.md` by hand.
+
+## Testing
+- Every story ships with tests for its acceptance criteria, plus an E2E flow if it has a screen.
+- A story with a screen: run its E2E flow locally with automated screen recording on, and attach the recording to the PR. Never commit recordings.
+- Every bug fix starts with a failing test. Show it failing, then fix it.
+- Run typecheck, lint, unit and integration before saying you're done. Commands are in `TESTING.md`.
+
+## Pull requests
+- One PR per branch, using the PR template, with `Closes #N`.
+- Never merge, approve or release. A person reviews and merges by hand.
+
+## Issues
+- GitHub Issues only, no GitHub Projects.
+- Epics: UPPERCASE title, label `epic`; stories attach as sub-issues.
+- Stories: lowercase user-story title ("as a <user>, i can ..."), with Acceptance criteria and Tests checklists.
+- Labels: `in progress`, `blocked`, `story`, `bug`, `chore`, `design`. No version labels.
+- Draft in `.temp/` first. Create, edit or close issues on GitHub only when asked.
+
+## Never commit
+- `.temp/` drafts, design PNGs, E2E recordings, secrets or `.env` files.
+
+## Skills
+Use them; these rules still win.
+- **ponytail:** keep code minimal. Run `/ponytail-review` before opening a PR.
+- **mattpocock/skills:** use `tdd` for stories and bug fixes, `diagnosing-bugs` for bugs, `domain-modeling` and `codebase-design` for structure, `code-review` before a PR.
+- Where a skill's format differs from these rules (`pr`, `to-tickets`, `implement`, `/ponytail-task-to-pr`), follow these rules.
+- Don't use `retro`: this project has no retros.
