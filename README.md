@@ -22,7 +22,7 @@ Full list: <link to the client's feature issue>.
 ├─ README.md                this file: pitch, features, stack, status
 ├─ AGENTS.md                rules for AI agents (short version of the rule files)
 ├─ CLAUDE.md                loads AGENTS.md for Claude Code
-├─ ISSUE_TRACKING.md        rules: issues, labels, sprints
+├─ ISSUE_TRACKING.md        rules: issues, types, labels, sprints
 ├─ COMMIT.md                rules: branches, commits, PRs, versioning, release
 ├─ TESTING.md               rules: test levels, tools, CI
 ├─ DESIGN.md                rules: design file and design stories
@@ -78,6 +78,10 @@ Tag each change you are happy with, and add it here under its version. To bring 
 The workflows in `.github/workflows` skip their jobs while the repo is a template, so they only run in projects made from it.
 
 ### Changelog
+#### v0.2.0 (2026-12-19)
+- GitHub issue types used: Feature (epics, stories), Bug, Task (chores, design). Issue templates set the type.
+- Labels cut to `epic`, `story`, `chore`, `design`. `bug` replaced by the Bug type; `in progress` and `blocked` dropped (linked branch/PR and "Blocked by" instead).
+
 #### v0.1.0 (2026-12-19)
 - Template published as a GitHub template repository, versioned with git tags.
 - One repo per project: the template is the repo itself. `repo/` flattened into the root; planning folder and nested repos dropped.

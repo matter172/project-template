@@ -8,10 +8,7 @@ while IFS='|' read -r name color desc; do
   gh label create "$name" --color "$color" --description "$desc" --force
 done <<'LABELS'
 epic|5319e7|Feature area; stories are its sub-issues
-story|a2eeef|One thing a user can do
-bug|d73a4a|Something isn't working
-chore|ededed|Setup, tooling, upkeep
-design|f9a8d4|Design work in the design file
-in progress|fbca04|Being worked on
-blocked|b60205|Waiting on something
+story|a2eeef|Feature: one thing a user can do
+chore|ededed|Task: setup, tooling, upkeep
+design|f9a8d4|Task: design work in the design file
 LABELS

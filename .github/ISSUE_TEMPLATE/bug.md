@@ -1,7 +1,7 @@
 ---
 name: Bug
 about: Something that doesn't work as expected.
-labels: bug
+type: Bug
 ---
 
 ## Steps

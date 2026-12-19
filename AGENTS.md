@@ -28,9 +28,10 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `COMMIT.md`, `TESTING.md`,
 
 ## Issues
 - GitHub Issues only, no GitHub Projects.
-- Epics: UPPERCASE title, label `epic`; stories attach as sub-issues.
-- Stories: lowercase user-story title ("as a <user>, i can ..."), with Acceptance criteria and Tests checklists.
-- Labels: `in progress`, `blocked`, `story`, `bug`, `chore`, `design`. No version labels.
+- Issue types: Feature (epics, stories), Bug, Task (chores, design).
+- Epics: UPPERCASE title, type Feature, label `epic`; stories attach as sub-issues.
+- Stories: type Feature, label `story`, lowercase user-story title ("as a <user>, i can ..."), with Acceptance criteria and Tests checklists.
+- Labels: `epic`, `story`, `chore`, `design` only. No status or version labels: link the branch/PR; mark blocks with "Blocked by".
 - Draft in `.temp/` first. Create, edit or close issues on GitHub only when asked.
 
 ## Never commit

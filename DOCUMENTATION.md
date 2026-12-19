@@ -3,7 +3,7 @@
 | File | Holds | Updated |
 |---|---|---|
 | `README.md` | Pitch, features, stack, status, next step | Status and next step whenever they change |
-| `ISSUE_TRACKING.md` | Issues, labels, sprints | Rarely: these are fixed rules |
+| `ISSUE_TRACKING.md` | Issues, types, labels, sprints | Rarely: these are fixed rules |
 | `COMMIT.md` | Branches, commits, PRs, versioning, release | Rarely: these are fixed rules |
 | `TESTING.md` | Test levels, tools, when they run | Tools and commands when the stack is set |
 | `DESIGN.md` | Design file and design stories | Rarely: these are fixed rules |
