@@ -17,7 +17,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 - Conventional Commits: `type(scope): summary`, with `Refs #N` in the body.
 - Atomic commits: it builds and the tests pass at each one.
 - `fix:` = patch, `feat:` = minor, `feat!:` / `BREAKING CHANGE:` = major. Pick the type honestly; it sets the version.
-- Never edit the version or `CHANGELOG.md` by hand.
+- Never edit the version or `CHANGELOG.md` by hand. Tags follow the tagging mode in `COMMIT.md` (`vX.Y.Z`, or `{component}-vX.Y.Z` per part); in manifest mode keep each commit to one part.
 
 ## Testing
 - Every story ships with tests for its acceptance criteria, plus an E2E flow if it has a screen.

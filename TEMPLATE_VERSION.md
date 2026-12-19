@@ -1,6 +1,6 @@
 # Template version
 
-**Version:** v0.3.0
+**Version:** v0.4.0
 
 In `project-template` this is the current version. In a project, it is the version the project started from or was last updated to: never edit it except when bringing in a template update.
 
@@ -22,6 +22,9 @@ git diff <project's version> <latest tag> -- . ':!README.md'   # run in a projec
 ```
 
 ## Changelog
+#### v0.4.0 (2026-12-19)
+- Tagging mode in `COMMIT.md`: single (`vX.Y.Z`, default) or manifest (`{component}-vX.Y.Z` per part, release-please manifest mode). `SETUP.md` makes the project pick one, and its placeholder check now covers `COMMIT.md`.
+
 #### v0.3.0 (2026-12-19)
 - `SETUP.md` added: the setup checklist, moved out of the README. Setup is done only when every placeholder is replaced and the branch flow is picked.
 - `TEMPLATE_VERSION.md` added: records the template version a project is on, plus the versioning rules and changelog moved out of the README. The README's **Template** line is removed.
