@@ -78,6 +78,10 @@ Tag each change you are happy with, and add it here under its version. To bring 
 The workflows in `.github/workflows` skip their jobs while the repo is a template, so they only run in projects made from it.
 
 ### Changelog
+#### v0.2.2 (2026-12-19)
+- New stories get "Blocked by" links to their blockers in the same sprint.
+- Priority labels `priority: high` / `priority: medium` / `priority: low` replace GitHub's Priority field, which personal repos don't have.
+
 #### v0.2.1 (2026-12-19)
 - `bug` label restored; bugs carry the Bug type and the `bug` label.
 
