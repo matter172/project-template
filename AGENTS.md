@@ -6,7 +6,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 
 ## Before you start
 - If `SETUP.md` exists, the project isn't set up yet: finish its checklist first, and never leave a `<...>` placeholder in the files it lists.
-- Never edit `TEMPLATE_VERSION.md` except when bringing in a template update.
+- Never edit `template` in `project.yml` or `TEMPLATE_VERSION.md` except when bringing in a template update.
 - Work only on an open GitHub issue. No issue, no code: draft one in `.temp/` and ask.
 - Read the issue's Acceptance criteria and Tests checklists. That is the scope; nothing more.
 - Write the smallest change that meets them.
@@ -14,7 +14,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 
 ## Branches and commits
 - Never push to `main`. One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
-- The project's branches and tagging are on the README's **Release** line (rules in `BRANCH.md`, `COMMIT.md`). Work lands only in `main`; never commit or open a PR into `staging` or `production`. Merged branches are deleted.
+- The project's branches and tagging are in `project.yml` (rules in `BRANCH.md`, `COMMIT.md`). Work lands only in `main`; never commit or open a PR into `staging` or `production`. Merged branches are deleted.
 - Conventional Commits: `type(scope): summary`, with `Refs #N` in the body.
 - Atomic commits: it builds and the tests pass at each one.
 - `fix:` = patch, `feat:` = minor, `feat!:` / `BREAKING CHANGE:` = major. Pick the type honestly; it sets the version.

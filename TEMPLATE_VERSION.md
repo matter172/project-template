@@ -1,27 +1,29 @@
-# Template version
+# Template versioning
 
-**Version:** v0.5.0
-
-In `project-template` this is the current version. In a project, it is the version the project started from or was last updated to: never edit it except when bringing in a template update.
+The version is `template` in `project.yml`. In `project-template` it is the current version. In a project, it is the version the project started from or was last updated to: never edit it except when bringing in a template update.
 
 ## Versioning
-The template is versioned by hand with git tags (`vX.Y.Z`), not by its own release workflow. The **Version** line above must always match the latest tag.
+The template is versioned by hand with git tags (`vX.Y.Z`), not by its own release workflow. `template` in `project.yml` must always match the latest tag.
 - patch: wording fixes
 - minor: a new rule or file
 - major: a rule change that breaks an existing project's workflow
 
-Each change: bump **Version**, add it to the changelog below, merge, then tag `main`.
+Each change: bump `template`, add it to the changelog below, merge, then tag `main`.
 
 The workflows in `.github/workflows` skip their jobs while the repo is a template, so they only run in projects made from it.
 
 ## Updating a project
-Diff the project's **Version** tag against the latest template tag, bring in the changes that apply, then set **Version** to the new tag.
+Diff the project's `template` tag against the latest template tag, bring in the changes that apply, then set `template` to the new tag.
 
 ```bash
-git diff <project's version> <latest tag> -- . ':!README.md'   # run in a project-template clone
+git diff <project's version> <latest tag> -- . ':!README.md' ':!project.yml'   # run in a project-template clone
 ```
 
 ## Changelog
+#### v0.6.0 (2026-12-19)
+- `project.yml` holds the setup choices: template version, branches, tags, release type, design tool. It replaces the README's **Release** line and `TEMPLATE_VERSION.md`'s **Version** line.
+- `scripts/check-setup.sh` replaces the placeholder grep: it also checks `project.yml` values and that `release.yml` matches. CI runs it. Test tools and commands stay in `TESTING.md`.
+
 #### v0.5.0 (2026-12-19)
 - `FEATURES.md` (features implemented or in progress) and `STACK.md` (stack in use) replace the README's planned features and planned stack. Planned work stays in issues.
 - README's status, next step, type and client removed. A **Release** line (single / 2 / 3 branch, single / manifest tags) holds the project's choices; `BRANCH.md` and `COMMIT.md` lose their **This project:** lines. Release branches (`X.Y-stable`) dropped until a project needs them.

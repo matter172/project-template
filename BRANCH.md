@@ -6,7 +6,7 @@
 - release-please tags releases `vX.Y.Z` on `main`. No `develop` or `hotfix/*`.
 
 ## Pick a flow
-Start with single branch; move up when going live needs a gate. Write the choice on the README's **Release** line.
+Start with single branch; move up when going live needs a gate. Set it as `release.branches` in `project.yml`.
 
 | Release | Branches | Goes live | For |
 |---|---|---|---|

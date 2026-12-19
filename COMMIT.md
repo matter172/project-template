@@ -27,7 +27,7 @@ Branches: see [BRANCH.md](BRANCH.md).
 - E2E then runs and attaches artifacts to the Release (see [TESTING.md](TESTING.md)).
 
 ## Tagging mode
-Pick one at setup and write it on the README's **Release** line; change only when the project's parts start shipping separately.
+Pick one at setup and set it as `release.tags` in `project.yml`; change only when the project's parts start shipping separately.
 
 | Mode | Tags | For |
 |---|---|---|
@@ -37,7 +37,7 @@ Pick one at setup and write it on the README's **Release** line; change only whe
 Manifest mode:
 - Each part is a folder with its own version, `CHANGELOG.md`, release PR and GitHub Release.
 - A commit belongs to the part whose folder it changes (not its scope). Keep commits to one part.
-- Add `release-please-config.json` and `.release-please-manifest.json` at the root, and in `release.yml` replace `release-type` with `config-file` and `manifest-file`:
+- Add `release-please-config.json` and `.release-please-manifest.json` at the root, set `release.type: manifest` in `project.yml`, and in `release.yml` replace `release-type` with `config-file` and `manifest-file`:
   ```json
   // release-please-config.json
   { "packages": {

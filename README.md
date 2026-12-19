@@ -6,20 +6,21 @@
 
 **Pitch:** <who it's for, what it replaces, what it does. 2 to 3 lines.>
 
-**Release:** <single branch / 2 branch / 3 branch>, <single / manifest> tags. See [BRANCH.md](BRANCH.md) and [COMMIT.md](COMMIT.md).
+Setup choices (template version, branches, tags, release type, design tool): [project.yml](project.yml).
 
 Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 
 ## Layout
 ```
 <project>/                  the repo
-├─ README.md                this file: name, pitch, release
+├─ README.md                this file: name, pitch
 ├─ FEATURES.md              features implemented or in progress
 ├─ STACK.md                 stack in use
 ├─ AGENTS.md                rules for AI agents (short version of the rule files)
 ├─ CLAUDE.md                loads AGENTS.md for Claude Code
 ├─ SETUP.md                 setup checklist (deleted once set up)
-├─ TEMPLATE_VERSION.md      template version, versioning, changelog
+├─ project.yml              setup choices: template version, release, design tool
+├─ TEMPLATE_VERSION.md      template versioning and changelog
 ├─ ISSUE_TRACKING.md        rules: issues, types, labels, sprints
 ├─ BRANCH.md                rules: branches (single, 2 or 3 branch)
 ├─ COMMIT.md                rules: commits, PRs, versioning, release
@@ -30,6 +31,7 @@ Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 ├─ .temp/                   drafts of epics, stories, issues (never committed)
 ├─ .github/                 issue templates, PR template, CI, release
 ├─ scripts/labels.sh        creates the label set
+├─ scripts/check-setup.sh   checks setup is complete (CI runs it)
 ├─ <design file>            all design work, research included
 ├─ <source folder>          the code
 └─ <test folder>            unit + integration; E2E flows beside it
