@@ -1,6 +1,6 @@
 # Template version
 
-**Version:** v0.4.0
+**Version:** v0.5.0
 
 In `project-template` this is the current version. In a project, it is the version the project started from or was last updated to: never edit it except when bringing in a template update.
 
@@ -22,6 +22,10 @@ git diff <project's version> <latest tag> -- . ':!README.md'   # run in a projec
 ```
 
 ## Changelog
+#### v0.5.0 (2026-12-19)
+- `FEATURES.md` (features implemented or in progress) and `STACK.md` (stack in use) replace the README's planned features and planned stack. Planned work stays in issues.
+- README's status and next step removed.
+
 #### v0.4.0 (2026-12-19)
 - Tagging mode in `COMMIT.md`: single (`vX.Y.Z`, default) or manifest (`{component}-vX.Y.Z` per part, release-please manifest mode). `SETUP.md` makes the project pick one, and its placeholder check now covers `COMMIT.md`.
 

@@ -2,7 +2,9 @@
 
 | File | Holds | Updated |
 |---|---|---|
-| `README.md` | Pitch, features, stack, status, next step | Status and next step whenever they change |
+| `README.md` | Name, pitch, type | Rarely |
+| `FEATURES.md` | Features implemented or in progress | When a story starts and when its PR merges |
+| `STACK.md` | Stack in use | In the PR that adds, swaps or removes a part |
 | `SETUP.md` | Setup checklist and placeholder check | Deleted once the project is set up |
 | `TEMPLATE_VERSION.md` | Template version, versioning, changelog | Only when a template update is brought in |
 | `ISSUE_TRACKING.md` | Issues, types, labels, sprints | Rarely: these are fixed rules |
@@ -14,3 +16,4 @@
 | `.temp/` | Drafts of epics, stories, issues | Never committed |
 
 - Client feedback goes into new issues, not into docs.
+- Planned features and stack ideas live in issues; docs describe only what exists or is being built.

@@ -10,6 +10,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 - Work only on an open GitHub issue. No issue, no code: draft one in `.temp/` and ask.
 - Read the issue's Acceptance criteria and Tests checklists. That is the scope; nothing more.
 - Write the smallest change that meets them.
+- Keep `FEATURES.md` (implemented or in progress only) and `STACK.md` (in use only) current in the same PR. Planned work stays in issues.
 
 ## Branches and commits
 - Never push to `main`. One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).

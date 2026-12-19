@@ -8,18 +8,14 @@
 
 **Type:** <portfolio / client / product>. Client and first user: <name>.
 
-## Planned features
-Full list: <link to the client's feature issue>.
-- <feature>
-- Later: <features after the MVP>
-
-## Planned stack
-- **<Part>:** <framework, database, hosting>
+Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 
 ## Layout
 ```
 <project>/                  the repo
-├─ README.md                this file: pitch, features, stack, status
+├─ README.md                this file: name, pitch, type
+├─ FEATURES.md              features implemented or in progress
+├─ STACK.md                 stack in use
 ├─ AGENTS.md                rules for AI agents (short version of the rule files)
 ├─ CLAUDE.md                loads AGENTS.md for Claude Code
 ├─ SETUP.md                 setup checklist (deleted once set up)
@@ -38,8 +34,3 @@ Full list: <link to the client's feature issue>.
 ├─ <source folder>          the code
 └─ <test folder>            unit + integration; E2E flows beside it
 ```
-
-## Status
-<YYYY-MM-DD>: <where things stand>.
-
-**Next step:** <issue #N, sprint, branch>.
