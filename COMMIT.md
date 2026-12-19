@@ -25,3 +25,27 @@ Branches: see [BRANCH.md](BRANCH.md).
 - `.github/workflows/release.yml` (release-please) keeps one release PR open with the next version and `CHANGELOG.md`.
 - Release when ready by reviewing and merging that PR: it tags `vX.Y.Z` and creates the GitHub Release.
 - E2E then runs and attaches artifacts to the Release (see [TESTING.md](TESTING.md)).
+
+## Tagging mode
+Pick one at setup; change only when the project's parts start shipping separately.
+
+| Mode | Tags | For |
+|---|---|---|
+| Single | `vX.Y.Z` | One thing ships: one app, site or package. The default. |
+| Manifest | `{component}-vX.Y.Z` per part (`api-v1.4.0`, `web-v2.1.0`) | Several parts in one repo that ship on their own schedules (backend and mobile app) |
+
+Manifest mode:
+- Each part is a folder with its own version, `CHANGELOG.md`, release PR and GitHub Release.
+- A commit belongs to the part whose folder it changes (not its scope). Keep commits to one part.
+- Add `release-please-config.json` and `.release-please-manifest.json` at the root, and in `release.yml` replace `release-type` with `config-file` and `manifest-file`:
+  ```json
+  // release-please-config.json
+  { "packages": {
+      "apps/api": { "release-type": "node", "component": "api" },
+      "apps/web": { "release-type": "node", "component": "web" } } }
+  // .release-please-manifest.json
+  { "apps/api": "0.1.0", "apps/web": "0.1.0" }
+  ```
+- Release jobs read per-part outputs (`apps/api--release_created`, `apps/api--tag_name`) instead of `release_created` and `tag_name`.
+
+**This project:** <single / manifest>

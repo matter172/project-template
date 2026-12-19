@@ -21,8 +21,12 @@ jobs:
         id: release
         with:
           # simple = version in version.txt. Use node, python, etc. to bump the stack's own manifest instead.
+          # Manifest tagging mode (see COMMIT.md): replace release-type with
+          #   config-file: release-please-config.json
+          #   manifest-file: .release-please-manifest.json
           release-type: simple
 
+  # Manifest mode: one job per part, using its outputs ('{path}--release_created', '{path}--tag_name').
   # Runs here rather than on a tag trigger: tags made by the built-in token don't start other workflows.
   e2e:
     needs: release-please
