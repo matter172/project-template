@@ -6,26 +6,22 @@
 
 **Pitch:** <who it's for, what it replaces, what it does. 2 to 3 lines.>
 
-**Type:** <portfolio / client / product>. Client and first user: <name>.
+**Release:** <single branch / 2 branch / 3 branch>, <single / manifest> tags. See [BRANCH.md](BRANCH.md) and [COMMIT.md](COMMIT.md).
 
-## Planned features
-Full list: <link to the client's feature issue>.
-- <feature>
-- Later: <features after the MVP>
-
-## Planned stack
-- **<Part>:** <framework, database, hosting>
+Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 
 ## Layout
 ```
 <project>/                  the repo
-├─ README.md                this file: pitch, features, stack, status
+├─ README.md                this file: name, pitch, release
+├─ FEATURES.md              features implemented or in progress
+├─ STACK.md                 stack in use
 ├─ AGENTS.md                rules for AI agents (short version of the rule files)
 ├─ CLAUDE.md                loads AGENTS.md for Claude Code
 ├─ SETUP.md                 setup checklist (deleted once set up)
 ├─ TEMPLATE_VERSION.md      template version, versioning, changelog
 ├─ ISSUE_TRACKING.md        rules: issues, types, labels, sprints
-├─ BRANCH.md                rules: branch flow (GitHub Flow or GitLab Flow)
+├─ BRANCH.md                rules: branches (single, 2 or 3 branch)
 ├─ COMMIT.md                rules: commits, PRs, versioning, release
 ├─ TESTING.md               rules: test levels, tools, CI
 ├─ DESIGN.md                rules: design file and design stories
@@ -38,8 +34,3 @@ Full list: <link to the client's feature issue>.
 ├─ <source folder>          the code
 └─ <test folder>            unit + integration; E2E flows beside it
 ```
-
-## Status
-<YYYY-MM-DD>: <where things stand>.
-
-**Next step:** <issue #N, sprint, branch>.

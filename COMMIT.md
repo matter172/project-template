@@ -27,7 +27,7 @@ Branches: see [BRANCH.md](BRANCH.md).
 - E2E then runs and attaches artifacts to the Release (see [TESTING.md](TESTING.md)).
 
 ## Tagging mode
-Pick one at setup; change only when the project's parts start shipping separately.
+Pick one at setup and write it on the README's **Release** line; change only when the project's parts start shipping separately.
 
 | Mode | Tags | For |
 |---|---|---|
@@ -47,5 +47,3 @@ Manifest mode:
   { "apps/api": "0.1.0", "apps/web": "0.1.0" }
   ```
 - Release jobs read per-part outputs (`apps/api--release_created`, `apps/api--tag_name`) instead of `release_created` and `tag_name`.
-
-**This project:** <single / manifest>
