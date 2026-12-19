@@ -6,7 +6,7 @@ Do this once, when a new project is made from the template. Setup is done only w
 - [ ] **Repo:** on GitHub, open `project-template`, press **Use this template** (fresh history), and clone it. Leave `template` in `project.yml` as it came: it records the template version this project started from.
 - [ ] **README:** fill in name, pitch and layout folders. `FEATURES.md` and `STACK.md` start empty: rows are added as work starts. If something isn't known yet, ask the client; never leave a placeholder.
 - [ ] **project.yml:** fill in every value: branches (`BRANCH.md`), tags and release type (`COMMIT.md`), design tool. Manifest: add the two config files and change `release.yml` as `COMMIT.md` shows.
-- [ ] **Tests and CI:** fill in the tools and commands in `TESTING.md` and the setup steps in `.github/workflows/ci.yml`, before the first feature.
+- [ ] **Tests and CI:** if the project has them, fill in the tools and commands in `TESTING.md` and the setup steps in `.github/workflows/ci.yml`, before the first feature.
 - [ ] **Release:** fill in `.github/workflows/release.yml` (release type or manifest files, E2E, artifacts) and turn on Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
 - [ ] **GitHub:** `gh auth login`, then `bash scripts/labels.sh` and `gh repo edit --delete-branch-on-merge`.
 - [ ] **Sprints:** create milestones `Sprint 1`, `Sprint 2`, ... (1 week each, Monday start).
@@ -23,7 +23,7 @@ Do this once, when a new project is made from the template. Setup is done only w
 | Release | SemVer from commits, release PR, E2E and artifacts | Tagging mode (`vX.Y.Z` or per part), release type, store or host |
 
 ## Check
-`bash scripts/check-setup.sh` must print `✓ setup complete`. It fails while any `<...>` is left in `README.md`, `TESTING.md`, `project.yml` or the workflows, or a `project.yml` value isn't allowed or doesn't match `release.yml`. CI runs it on every PR.
+Run `bash scripts/check-setup.sh` locally; it must print `✓ setup complete`. It fails while any of the template's own placeholders is left in `README.md`, `TESTING.md`, `project.yml` or the workflows, or a `project.yml` value isn't allowed or doesn't match `release.yml`. Your own `<...>` text (a `<plugin>` example) doesn't count. If the project has CI, `ci.yml` runs it on every PR too; without CI or a release workflow, those parts are skipped.
 
 The `<...>` in the issue templates, PR template, `AGENTS.md` and `ISSUE_TRACKING.md` stay: they are filled in per issue or PR.
 
