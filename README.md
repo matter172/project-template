@@ -30,7 +30,7 @@ Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 ├─ .gitignore               ignores .temp/
 ├─ .gitattributes           keeps shell scripts LF
 ├─ .temp/                   drafts of epics, stories, issues (never committed)
-├─ .github/                 issue templates, PR template, CI, release
+├─ .github/                 issue templates, PR template, CI, release, epic auto-close
 ├─ scripts/labels.sh        creates the label set
 ├─ scripts/check-setup.sh   checks setup is complete (CI runs it)
 ├─ <design file>            all design work, research included

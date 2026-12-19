@@ -18,5 +18,5 @@ GitHub Issues only, no GitHub Projects.
 ## Sprints
 - **Backlog:** open stories and bugs with no milestone; filter by priority label, high first. Versions are not labels: a release holds whatever is merged when it's cut (see [COMMIT.md](COMMIT.md)).
 - **Sprints:** 1-week milestones (`Sprint 1`, `Sprint 2`, ...), Monday start.
-- **Done:** PR merged and issue closed.
+- **Done:** PR merged and issue closed. An epic closes on its own when its last sub-issue closes (`close-epics.yml`).
 - **End of sprint:** demo to the client, file feedback as new issues.
