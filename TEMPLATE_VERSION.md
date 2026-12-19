@@ -24,7 +24,7 @@ git diff <project's version> <latest tag> -- . ':!README.md'   # run in a projec
 ## Changelog
 #### v0.5.0 (2026-12-19)
 - `FEATURES.md` (features implemented or in progress) and `STACK.md` (stack in use) replace the README's planned features and planned stack. Planned work stays in issues.
-- README's status and next step removed.
+- README's status, next step, type and client removed. A **Release** line (single / 2 / 3 branch, single / manifest tags) holds the project's choices; `BRANCH.md` and `COMMIT.md` lose their **This project:** lines. Release branches (`X.Y-stable`) dropped until a project needs them.
 
 #### v0.4.0 (2026-12-19)
 - Tagging mode in `COMMIT.md`: single (`vX.Y.Z`, default) or manifest (`{component}-vX.Y.Z` per part, release-please manifest mode). `SETUP.md` makes the project pick one, and its placeholder check now covers `COMMIT.md`.

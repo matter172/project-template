@@ -14,7 +14,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 
 ## Branches and commits
 - Never push to `main`. One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
-- The project's flow is in `BRANCH.md`. Work lands only in `main`; never commit or open a PR into `staging`, `production` or `-stable` branches. Merged branches are deleted.
+- The project's branches and tagging are on the README's **Release** line (rules in `BRANCH.md`, `COMMIT.md`). Work lands only in `main`; never commit or open a PR into `staging` or `production`. Merged branches are deleted.
 - Conventional Commits: `type(scope): summary`, with `Refs #N` in the body.
 - Atomic commits: it builds and the tests pass at each one.
 - `fix:` = patch, `feat:` = minor, `feat!:` / `BREAKING CHANGE:` = major. Pick the type honestly; it sets the version.
