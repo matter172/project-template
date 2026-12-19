@@ -78,6 +78,9 @@ Tag each change you are happy with, and add it here under its version. To bring 
 The workflows in `.github/workflows` skip their jobs while the repo is a template, so they only run in projects made from it.
 
 ### Changelog
+#### v0.2.1 (2026-12-19)
+- `bug` label restored; bugs carry the Bug type and the `bug` label.
+
 #### v0.2.0 (2026-12-19)
 - GitHub issue types used: Feature (epics, stories), Bug, Task (chores, design). Issue templates set the type.
 - Labels cut to `epic`, `story`, `chore`, `design`. `bug` replaced by the Bug type; `in progress` and `blocked` dropped (linked branch/PR and "Blocked by" instead).

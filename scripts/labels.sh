@@ -9,6 +9,7 @@ while IFS='|' read -r name color desc; do
 done <<'LABELS'
 epic|5319e7|Feature area; stories are its sub-issues
 story|a2eeef|Feature: one thing a user can do
+bug|d73a4a|Bug: something isn't working
 chore|ededed|Task: setup, tooling, upkeep
 design|f9a8d4|Task: design work in the design file
 LABELS
