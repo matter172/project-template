@@ -8,7 +8,7 @@ The template is versioned by hand with git tags (`vX.Y.Z`), not by its own relea
 - minor: a new rule or file
 - major: a rule change that breaks an existing project's workflow
 
-Each change: bump `template`, add it to the changelog below, merge, then tag `main`.
+Each change: bump `template`, add it to the changelog below, merge, then tag `main`. A new or changed placeholder also goes in the list in `scripts/check-setup.sh`.
 
 The workflows in `.github/workflows` skip their jobs while the repo is a template, so they only run in projects made from it.
 
@@ -20,6 +20,9 @@ git diff <project's version> <latest tag> -- . ':!README.md' ':!project.yml'   #
 ```
 
 ## Changelog
+#### v0.6.1 (2026-12-19)
+- `check-setup.sh` flags only the template's own placeholders, so a project's own `<...>` text (a `<plugin>` example) no longer fails it. It runs without CI or a release workflow; `SETUP.md` says to run it locally.
+
 #### v0.6.0 (2026-12-19)
 - `project.yml` holds the setup choices: template version, branches, tags, release type, design tool. It replaces the README's **Release** line and `TEMPLATE_VERSION.md`'s **Version** line.
 - `scripts/check-setup.sh` replaces the placeholder grep: it also checks `project.yml` values and that `release.yml` matches. CI runs it. Test tools and commands stay in `TESTING.md`.
