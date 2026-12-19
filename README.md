@@ -28,6 +28,7 @@ Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 ├─ DESIGN.md                rules: design file and design stories
 ├─ DOCUMENTATION.md         rules: which doc holds what
 ├─ .gitignore               ignores .temp/
+├─ .gitattributes           keeps shell scripts LF
 ├─ .temp/                   drafts of epics, stories, issues (never committed)
 ├─ .github/                 issue templates, PR template, CI, release
 ├─ scripts/labels.sh        creates the label set
