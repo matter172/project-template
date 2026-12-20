@@ -3,11 +3,10 @@ name: Story
 about: One thing a user can do. Goes into a sprint.
 title: "as a <user>, i can <action>"
 type: Feature
-labels: story
+labels: [story, "priority: medium", "effort: medium"]
 ---
 
-## Why
-<So that ...>
+So that <...>
 
 ## Acceptance criteria
 - [ ] <observable result>
@@ -15,6 +14,6 @@ labels: story
 ## Tests
 - [ ] Unit: <logic>
 - [ ] Integration: <data / API>
-- [ ] E2E flow (if it has a screen): <flow name>, recorded locally and attached to the PR
+- [ ] E2E (if it has a screen): <flow>, recorded and attached to the PR
 
-Design: #<design issue, if any>
+Design: #<N, if any>

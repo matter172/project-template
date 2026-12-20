@@ -19,21 +19,22 @@ Features: [FEATURES.md](FEATURES.md). Stack: [STACK.md](STACK.md).
 ├─ AGENTS.md                rules for AI agents (short version of the rule files)
 ├─ CLAUDE.md                loads AGENTS.md for Claude Code
 ├─ SETUP.md                 setup checklist (deleted once set up)
-├─ project.yml              setup choices: template version, release, design tool
+├─ project.yml              setup choices: template version, release, design tool (or none)
 ├─ TEMPLATE_VERSION.md      template versioning and changelog
 ├─ ISSUE_TRACKING.md        rules: issues, types, labels, sprints
-├─ BRANCH.md                rules: branches (single, 2 or 3 branch)
+├─ BRANCH.md                rules: branches (single, 2 or 3 branch), protection, going live
 ├─ COMMIT.md                rules: commits, PRs, versioning, release
 ├─ TESTING.md               rules: test levels, tools, CI
 ├─ DESIGN.md                rules: design file and design stories
 ├─ DOCUMENTATION.md         rules: which doc holds what
-├─ .gitignore               ignores .temp/
+├─ .gitignore               ignores .temp/, .env, design PNGs, E2E recordings
 ├─ .gitattributes           keeps shell scripts LF
 ├─ .temp/                   drafts of epics, stories, issues (never committed)
-├─ .github/                 issue templates, PR template, CI, release, epic auto-close
+├─ .github/                 issue templates (epic, story, bug, chore, design, feedback), PR template, CI, release, dependabot
 ├─ scripts/labels.sh        creates the label set
+├─ scripts/protect-branches.sh  protects main (and staging / production) per project.yml
 ├─ scripts/check-setup.sh   checks setup is complete (CI runs it)
-├─ <design file>            all design work, research included
+├─ <design file>            all design work, research included (none if design_tool is none)
 ├─ <source folder>          the code
 └─ <test folder>            unit + integration; E2E flows beside it
 ```

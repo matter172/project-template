@@ -13,7 +13,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 - Keep `FEATURES.md` (implemented or in progress only) and `STACK.md` (in use only) current in the same PR. Planned work stays in issues.
 
 ## Branches and commits
-- Never push to `main`. One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
+- Never push to `main` (it is protected: PR only, CI must pass). One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
 - The project's branches and tagging are in `project.yml` (rules in `BRANCH.md`, `COMMIT.md`). Work lands only in `main`; never commit or open a PR into `staging` or `production`. Merged branches are deleted.
 - Conventional Commits: `type(scope): summary`, with `Refs #N` in the body.
 - Atomic commits: it builds and the tests pass at each one.
@@ -33,18 +33,13 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 ## Issues
 - GitHub Issues only, no GitHub Projects.
 - Issue types: Feature (epics, stories), Bug, Task (chores, design).
-- Epics: UPPERCASE title, type Feature, label `epic`; stories attach as sub-issues. An epic closes on its own when its last sub-issue closes; don't close it by hand.
+- Epics: UPPERCASE title, type Feature, label `epic`; stories attach as sub-issues. An epic is closed by hand once all its sub-issues are closed; when you close an epic's last sub-issue, say so, and close the epic only when asked.
 - Stories: type Feature, label `story`, lowercase user-story title ("as a <user>, i can ..."), with Acceptance criteria and Tests checklists.
 - When creating a story, check for blockers and add them with "Blocked by", only those in the same sprint. Check again when a story moves into a sprint.
-- Labels: `epic`, `story`, `bug`, `chore`, `design`, and one of `priority: high` / `priority: medium` / `priority: low` on every epic, story and bug. No status or version labels: link the branch/PR; mark blocks with "Blocked by".
+- Labels: `epic`, `story`, `bug`, `chore`, `design`, `feedback` (if kept), one of `priority: high` / `priority: medium` / `priority: low` on every epic, story and bug, and one of `effort: low` / `effort: medium` / `effort: high` on every story. No status or version labels: link the branch/PR; mark blocks with "Blocked by".
+- Use the issue template for each kind (`.github/ISSUE_TEMPLATE`: epic, story, bug, chore, design, feedback). They add `priority: medium` (and `effort: medium` on stories); set the real values.
+- If `design_tool` in `project.yml` is `none`, there are no design issues and `DESIGN.md` doesn't apply.
 - Draft in `.temp/` first. Create, edit or close issues on GitHub only when asked.
 
 ## Never commit
-- `.temp/` drafts, design PNGs, E2E recordings, secrets or `.env` files.
-
-## Skills
-Use them; these rules still win.
-- **ponytail:** keep code minimal. Run `/ponytail-review` before opening a PR.
-- **mattpocock/skills:** use `tdd` for stories and bug fixes, `diagnosing-bugs` for bugs, `domain-modeling` and `codebase-design` for structure, `code-review` before a PR.
-- Where a skill's format differs from these rules (`pr`, `to-tickets`, `implement`, `/ponytail-task-to-pr`), follow these rules.
-- Don't use `retro`: this project has no retros.
+- `.temp/` drafts, design PNGs, E2E recordings, secrets or `.env` files (`.gitignore` covers the usual paths; check `git status` for others).

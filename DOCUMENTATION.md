@@ -13,7 +13,7 @@
 | `COMMIT.md` | Commits, PRs, versioning, release, tagging mode | Rarely: these are fixed rules |
 | `TESTING.md` | Test levels, tools, when they run | Tools and commands when the stack is set |
 | `DESIGN.md` | Design file and design stories | Rarely: these are fixed rules |
-| `AGENTS.md` | Short rules for AI agents, skills to use | Whenever a rule file changes |
+| `AGENTS.md` | Short rules for AI agents | Whenever a rule file changes |
 | `.temp/` | Drafts of epics, stories, issues | Never committed |
 
 - Client feedback goes into new issues, not into docs.
