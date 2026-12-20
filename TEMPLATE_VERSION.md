@@ -20,6 +20,9 @@ git diff <project's version> <latest tag> -- . ':!README.md' ':!project.yml'   #
 ```
 
 ## Changelog
+#### v0.9.1 (2026-12-20)
+- `scripts/protect-branches.sh` skips with a warning on a free private repo (GitHub has no branch protection there without Pro / Team) instead of failing. `BRANCH.md`, `SETUP.md`, `AGENTS.md` and `ci.yml` say the PR-only rule still holds there, kept by hand.
+
 #### v0.9.0 (2026-12-20)
 - `.gitignore` covers what `AGENTS.md` says never to commit: `.env` files, design PNGs in the root, E2E recordings and reports.
 - Issue templates trimmed to the minimum, with `chore` and `design` templates added and blank issues turned off. Epic, story and bug templates add `priority: medium`.

@@ -20,7 +20,7 @@ Single branch is GitHub Flow; 2 and 3 branch are GitLab Flow.
 At the end of setup (`SETUP.md`): `bash scripts/protect-branches.sh`. It reads the flow from `project.yml`.
 - `main`: changes only by PR, CI must pass, no force push or delete. Admins too, so no direct pushes.
 - `staging` / `production`: created from `main` if missing; no force push or delete, so they only move forward.
-- Needs a public repo, or GitHub Pro for a private one.
+- Needs a public repo, or GitHub Pro / Team for a private one. On a free private repo the script skips with a warning and nothing blocks a push to `main`: the rules still apply, kept by hand. Never push to `main`; every change goes through a PR and waits for CI.
 
 ## Go live (2 and 3 branch)
 A person moves the branch to a release tag by hand; nothing does it automatically. The push fails unless it is a fast-forward.

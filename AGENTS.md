@@ -13,7 +13,7 @@ Full rules are in the repo root: `ISSUE_TRACKING.md`, `BRANCH.md`, `COMMIT.md`, 
 - Keep `FEATURES.md` (implemented or in progress only) and `STACK.md` (in use only) current in the same PR. Planned work stays in issues.
 
 ## Branches and commits
-- Never push to `main` (it is protected: PR only, CI must pass). One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
+- Never push to `main`: PR only, CI must pass. This holds even where GitHub doesn't enforce it (a free private repo has no branch protection). One branch per issue: `type/N-short-name` (`feat/12-log-a-set`).
 - The project's branches and tagging are in `project.yml` (rules in `BRANCH.md`, `COMMIT.md`). Work lands only in `main`; never commit or open a PR into `staging` or `production`. Merged branches are deleted.
 - Conventional Commits: `type(scope): summary`, with `Refs #N` in the body.
 - Atomic commits: it builds and the tests pass at each one.

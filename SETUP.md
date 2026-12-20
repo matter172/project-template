@@ -29,4 +29,4 @@ Run `bash scripts/check-setup.sh` locally; it must print `✓ setup complete`. I
 The `<...>` in the issue templates, PR template, `AGENTS.md` and `ISSUE_TRACKING.md` stay: they are filled in per issue or PR.
 
 ## Finish
-Delete `SETUP.md`, commit `chore: set up project from template vX.Y.Z` and push. Then protect the branches: `bash scripts/protect-branches.sh` (see `BRANCH.md`). From here on, every change goes through a PR.
+Delete `SETUP.md`, commit `chore: set up project from template vX.Y.Z` and push. Then protect the branches: `bash scripts/protect-branches.sh` (see `BRANCH.md`; on a free private repo it skips, since GitHub only protects branches there with Pro / Team). From here on, every change goes through a PR.
