@@ -20,6 +20,9 @@ git diff <project's version> <latest tag> -- . ':!README.md' ':!project.yml'   #
 ```
 
 ## Changelog
+#### v0.8.0 (2026-12-20)
+- `FEATURES.md` is a checklist instead of a table (`- [ ]` in progress, `- [x]` done), with a choice of layouts: by major version (minor version on each line), by custom heading, by component, or flat. `SETUP.md` has the project pick one.
+
 #### v0.7.0 (2026-12-19)
 - `.github/workflows/close-epics.yml`: when an issue closes, its parent epic closes too once all the epic's sub-issues are closed. GitHub doesn't do this itself.
 

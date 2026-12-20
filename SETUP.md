@@ -4,7 +4,7 @@ Do this once, when a new project is made from the template. Setup is done only w
 
 ## Steps
 - [ ] **Repo:** on GitHub, open `project-template`, press **Use this template** (fresh history), and clone it. Leave `template` in `project.yml` as it came: it records the template version this project started from.
-- [ ] **README:** fill in name, pitch and layout folders. `FEATURES.md` and `STACK.md` start empty: rows are added as work starts. If something isn't known yet, ask the client; never leave a placeholder.
+- [ ] **README:** fill in name, pitch and layout folders. `FEATURES.md` and `STACK.md` start empty: lines are added as work starts. In `FEATURES.md`, pick a layout and delete the other examples. If something isn't known yet, ask the client; never leave a placeholder.
 - [ ] **project.yml:** fill in every value: branches (`BRANCH.md`), tags and release type (`COMMIT.md`), design tool. Manifest: add the two config files and change `release.yml` as `COMMIT.md` shows.
 - [ ] **Tests and CI:** if the project has them, fill in the tools and commands in `TESTING.md` and the setup steps in `.github/workflows/ci.yml`, before the first feature.
 - [ ] **Release:** fill in `.github/workflows/release.yml` (release type or manifest files, E2E, artifacts) and turn on Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".

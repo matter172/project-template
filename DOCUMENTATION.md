@@ -4,7 +4,7 @@
 |---|---|---|
 | `README.md` | Name, pitch | Rarely |
 | `project.yml` | Setup choices: template version, branches, tags, release type, design tool | At setup; `template` only when a template update is brought in |
-| `FEATURES.md` | Features implemented or in progress | When a story starts and when its PR merges |
+| `FEATURES.md` | Features implemented or in progress, as a checklist (layout picked per project) | When a story starts and when its PR merges |
 | `STACK.md` | Stack in use | In the PR that adds, swaps or removes a part |
 | `SETUP.md` | Setup checklist and placeholder check | Deleted once the project is set up |
 | `TEMPLATE_VERSION.md` | Template versioning rules and changelog | Only when a template update is brought in |
