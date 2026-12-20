@@ -1,11 +1,11 @@
 # Setup choices for this project, filled in once (see SETUP.md).
 # scripts/check-setup.sh checks every value; CI runs it.
 
-template: v0.8.0                    # project-template version this repo is on; change only when bringing in a template update
+template: v0.9.0                    # project-template version this repo is on; change only when bringing in a template update
 
 release:
   branches: <single / 2 / 3>        # BRANCH.md
   tags: <single / manifest>         # COMMIT.md
   type: <simple / node / python...> # release-please release type (release.yml); "manifest" when tags is manifest
 
-design_tool: <lunacy / figma>       # DESIGN.md
+design_tool: <lunacy / figma / none> # DESIGN.md; none when the project has no design work

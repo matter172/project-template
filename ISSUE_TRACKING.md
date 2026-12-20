@@ -9,14 +9,16 @@ GitHub Issues only, no GitHub Projects.
 - **Chores:** type Task, label `chore` (setup, tooling, upkeep).
 - **Design:** type Task, label `design`; stories link to it with `Design: #N`.
 - **Drafts:** written in `.temp/` first, never committed.
+- **Templates:** one per kind in `.github/ISSUE_TEMPLATE` (epic, story, bug, chore, design, and client feedback if kept). Blank issues are off.
 
 ## Types, labels and priority
 - **Types:** GitHub's issue types, Feature / Bug / Task, set on every issue.
-- **Labels:** `epic`, `story`, `bug`, `chore`, `design`, plus priority. Created by `scripts/labels.sh`. No status labels: a linked branch or PR shows work in progress; GitHub's "Blocked by" relationship shows a block (a comment if the blocker is outside GitHub).
-- **Priority:** one label on every epic, story and bug: `priority: high` / `priority: medium` / `priority: low`. (GitHub's Priority field needs an org or Projects, so it isn't used.)
+- **Labels:** `epic`, `story`, `bug`, `chore`, `design`, `feedback` (only if the project has a client giving feedback), plus priority and effort. Created by `scripts/labels.sh`. No status labels: a linked branch or PR shows work in progress; GitHub's "Blocked by" relationship shows a block (a comment if the blocker is outside GitHub).
+- **Priority:** one label on every epic, story and bug: `priority: high` / `priority: medium` / `priority: low`. The issue templates add `priority: medium`; change it when the issue is created.
+- **Effort:** one label on every story, an estimate, not a date: `effort: low` (a few hours) / `effort: medium` (a day or two) / `effort: high` (several days; consider splitting the story). The story template adds `effort: medium`. (GitHub's Priority field needs an org or Projects, so it isn't used.)
 
 ## Sprints
 - **Backlog:** open stories and bugs with no milestone; filter by priority label, high first. Versions are not labels: a release holds whatever is merged when it's cut (see [COMMIT.md](COMMIT.md)).
 - **Sprints:** 1-week milestones (`Sprint 1`, `Sprint 2`, ...), Monday start.
-- **Done:** PR merged and issue closed. An epic closes on its own when its last sub-issue closes (`close-epics.yml`).
-- **End of sprint:** demo to the client, file feedback as new issues.
+- **Done:** PR merged and issue closed. Close an epic by hand once all its sub-issues are closed; reopen it if a story is added or reopened later.
+- **End of sprint:** demo to the client. Feedback goes into a `feedback` issue (if the project kept that template), then into new stories or bugs; close the feedback issue once it is split up.

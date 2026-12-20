@@ -34,7 +34,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # Replace with your stack's setup, E2E run and build.
+      # Replace with your stack's setup, E2E run and build, then delete this line.
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci

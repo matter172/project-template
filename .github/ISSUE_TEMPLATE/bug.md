@@ -2,17 +2,13 @@
 name: Bug
 about: Something that doesn't work as expected.
 type: Bug
-labels: bug
+labels: [bug, "priority: medium"]
 ---
 
-## Steps
 1. <step>
 
-## Expected / actual
 - Expected: <...>
 - Actual: <...>
+- Version / device: <...>
 
-## Device / version
-<...>
-
-- [ ] A test that fails on this bug is written first
+- [ ] A failing test is written first

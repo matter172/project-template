@@ -1,2 +1,17 @@
-# Local drafts of epics, stories and issues (never committed)
+# Local drafts of epics, stories and issues
 .temp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Design PNG exports in the root (attached to issues, not committed). App images in the source folder are kept.
+/*.png
+
+# E2E recordings and reports (attached to PRs, not committed)
+test-results/
+playwright-report/
+videos/
+/*.webm
+/*.mp4
