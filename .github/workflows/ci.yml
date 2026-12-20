@@ -1,4 +1,4 @@
-# Runs on every PR. A failing job blocks merge (scripts/protect-branches.sh makes the check required).
+# Runs on every PR. A failing job blocks merge (scripts/protect-branches.sh makes the check required, where the plan has branch protection).
 name: CI
 on:
   pull_request:
